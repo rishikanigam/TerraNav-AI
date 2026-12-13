@@ -1,0 +1,10 @@
+# Initial lightweight development dependencies.
+# Pin exact versions after the first reproducible environment test.
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+PyYAML
+tqdm
+pytest
