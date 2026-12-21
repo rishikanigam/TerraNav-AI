@@ -30,8 +30,14 @@ The data preparation and input-pipeline milestones are complete according to the
 
 No U-Net training, model accuracy, IoU score, or navigation performance is claimed at this stage.
 
-## Completed local notebooks
+## Repository notebooks
 
-- `02_dataset_preparation.ipynb`
-- `03_data_visualization.ipynb`
-- `04_data_preprocessing.ipynb`
+The current notebook sequence is:
+
+1. `01_ai4mars_dataset_audit.ipynb` — initial dataset structure audit.
+2. `01_ai4mars_nav_dataset_preparation.ipynb` — NAV label identification and image-mask pairing.
+3. `02_ai4mars_nav_dataset_visualization.ipynb` — sample visualization and class distribution.
+4. `03_ai4mars_nav_dataset_preprocessing.ipynb` — validation, extraction, and resizing.
+5. `04_ai4mars_nav_training_testing.ipynb` — train/test split and PyTorch input-pipeline checks.
+
+See [../notebooks/README.md](../notebooks/README.md) for run instructions.
