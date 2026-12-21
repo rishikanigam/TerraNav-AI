@@ -1,4 +1,4 @@
-# Initial lightweight development dependencies.
+# Core development and data-processing dependencies.
 # Pin exact versions after the first reproducible environment test.
 numpy
 scipy
@@ -8,3 +8,9 @@ scikit-learn
 PyYAML
 tqdm
 pytest
+Pillow
+
+# The training notebook uses PyTorch. Google Colab generally provides it
+# in its runtime; for local setups, install the build appropriate for your
+# operating system and CUDA version using https://pytorch.org/get-started/locally/.
+torch
