@@ -4,11 +4,11 @@ The notebooks follow the AI4Mars NAV data workflow in order and are designed for
 
 | Order | Notebook | Purpose |
 |---|---|---|
-| 01 | `01_ai4mars_dataset_audit.ipynb` | Initial archive and dataset structure audit |
-| 02 | `01_ai4mars_nav_dataset_preparation.ipynb` | NAV label inspection, image-mask matching, pairing audit, and clean manifest creation |
-| 03 | `02_ai4mars_nav_dataset_visualization.ipynb` | Visual inspection of rover images and NAV masks; terrain class pixel distribution |
-| 04 | `03_ai4mars_nav_dataset_preprocessing.ipynb` | Pair validation, extraction, resizing to 512 × 512, and mask-label validation |
-| 05 | `04_ai4mars_nav_training_testing.ipynb` | Train/test split, PyTorch Dataset and DataLoader setup, and batch-shape validation |
+| 00 | `00_ai4mars_dataset_audit.ipynb` | Initial archive and dataset structure audit |
+| 01 | `01_ai4mars_nav_dataset_preparation.ipynb` | NAV label inspection, image-mask matching, pairing audit, and clean manifest creation |
+| 02 | `02_ai4mars_nav_dataset_visualization.ipynb` | Visual inspection of rover images and NAV masks; terrain class pixel distribution |
+| 03 | `03_ai4mars_nav_dataset_preprocessing.ipynb` | Pair validation, extraction, resizing to 512 × 512, and mask-label validation |
+| 04 | `04_ai4mars_nav_training_testing.ipynb` | Train/test split, PyTorch Dataset and DataLoader setup, and batch-shape validation |
 
 ## Running in Colab
 
