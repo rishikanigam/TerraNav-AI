@@ -113,4 +113,4 @@ The next planned implementation milestone is a four-class U-Net segmentation bas
 
 ## License
 
-A license has not yet been selected. Until one is added, reuse and redistribution permissions are not granted by this repository.
+This repository is **not open source**. The [LICENSE](LICENSE) file reserves all rights to the copyright holder. Viewing and academic discussion are permitted under the terms stated there; copying, modification, redistribution, and other uses require prior written permission. No open-source license has been granted.
