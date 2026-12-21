@@ -74,21 +74,14 @@ Dataset versions, licenses, splits, and provenance must be documented before use
 
 ```text
 .
-├── configs/
-├── data/                  # Dataset instructions only; data are not committed
-├── docs/
-├── experiments/
-├── notebooks/
-├── results/               # Tracked summaries/figures, not large artifacts
-├── scripts/
-├── src/terranav/
-│   ├── adaptation/
-│   ├── evaluation/
-│   ├── navigation/
-│   ├── perception/
-│   ├── simulation/
-│   └── traversability/
-└── tests/
+├── data/                  # Dataset instructions only; data stay outside Git
+│   └── README.md
+├── docs/                  # Research and implementation documentation
+├── notebooks/             # Dataset audit and workflow notebooks
+├── results/               # Documentation only until experiments are run
+├── src/terranav/          # Python package scaffold
+│   └── __init__.py
+└── tests/                 # Package tests
 ```
 
 ## Getting started
