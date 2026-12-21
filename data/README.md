@@ -1,16 +1,36 @@
-# Data
+# Dataset setup
 
-This directory is reserved for dataset manifests, split definitions, and documentation.
+TerraNav AI uses the AI4Mars dataset, focusing on Mars 2020 (M2020) NAV annotations.
 
-Do not commit downloaded datasets, large image collections, or derived data artifacts to Git. Follow each dataset's terms, citation requirements, and redistribution restrictions.
+Do **not** commit the original dataset archive, extracted images, masks, or generated manifests to this repository. The archive is large and may have separate dataset terms.
 
-## Candidate source
+## Google Drive layout used by the Colab notebooks
 
-AI4Mars is a candidate source of real Mars rover imagery for terrain-perception research. Before use, document:
-- Exact dataset release/version and source URL
-- License and permitted use
-- Label taxonomy and annotation limitations
-- Download date and checksums where practical
-- Preprocessing steps and train/validation/test split definitions
+```text
+MyDrive/
+└── TerraNav-AI/
+    └── data/
+        ├── raw/
+        │   └── AI4Mars.zip
+        └── processed/
+            ├── clean_nav_dataset.csv
+            ├── validated_nav_dataset.csv
+            ├── images/
+            ├── masks/
+            ├── resized_images/
+            └── resized_masks/
+```
 
-Semantic terrain labels are not direct measurements of rover traversability. Physical mobility labels such as slip or sinkage may require simulator measurements or another carefully documented source.
+The notebooks use paths rooted at `/content/drive/MyDrive/TerraNav-AI/data/`. Generated filenames may vary depending on which cells have been run.
+
+## NAV label mapping
+
+| Mask value | Meaning |
+|---:|---|
+| 0 | Soil |
+| 1 | Bedrock |
+| 2 | Sand |
+| 3 | Big rock |
+| 255 | Unlabeled (ignore during training) |
+
+Review the dataset's official terms, version, and attribution requirements before downloading or redistributing AI4Mars. This repository contains code and instructions, not the dataset.
