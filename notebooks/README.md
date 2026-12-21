@@ -1,22 +1,22 @@
 # Notebooks
 
-The notebooks are ordered by workflow and were developed for Google Colab. They expect AI4Mars data and generated manifests to be available in Google Drive.
+The notebooks follow the data workflow in order and are designed for Google Colab. They expect the AI4Mars archive and generated files to be stored in Google Drive.
 
-| Notebook | Purpose | Status |
+| Order | Notebook | Purpose |
 |---|---|---|
-| [01_ai4mars_dataset_audit.ipynb](./01_ai4mars_dataset_audit.ipynb) | Initial AI4Mars archive and dataset audit | In repository |
-| [02_dataset_preparation.ipynb](./02_dataset_preparation.ipynb) | NAV labels, image-mask pairing, pairing audit, and clean manifest preparation | Completed locally; upload pending |
-| [03_data_visualization.ipynb](./03_data_visualization.ipynb) | Image/mask visualization and terrain pixel distribution | Completed locally; upload pending |
-| [04_data_preprocessing.ipynb](./04_data_preprocessing.ipynb) | Pair validation, extraction, resizing, and mask-label checks | Completed locally; upload pending |
+| 01 | `01_ai4mars_dataset_audit.ipynb` | Initial archive and dataset structure audit |
+| 02 | `02_ai4mars_nav_dataset_preparation.ipynb` | NAV label inspection, image-mask matching, pairing audit, and clean manifest creation |
+| 03 | `03_ai4mars_nav_dataset_visualization.ipynb` | Visual inspection of rover images and NAV masks; terrain class pixel distribution |
+| 04 | `04_ai4mars_nav_dataset_preprocessing.ipynb` | Pair validation, extraction, resizing to 512 × 512, and mask-label validation |
 
 ## Running in Colab
 
 1. Open a notebook in Google Colab.
 2. Mount Google Drive when prompted.
-3. Update dataset paths if your Drive folder differs.
-4. Run cells in order.
+3. Confirm that the archive is at `/content/drive/MyDrive/TerraNav-AI/data/raw/AI4Mars.zip`.
+4. Run the notebook cells in order.
 
-Large datasets, extracted images, masks, and generated training artifacts should remain outside Git.
+Keep the original dataset, extracted images and masks, generated manifests, and model artifacts outside Git.
 
 ## NAV class IDs
 
@@ -28,4 +28,4 @@ Large datasets, extracted images, masks, and generated training artifacts should
 | 3 | Big rock |
 | 255 | Unlabeled / ignore |
 
-The preprocessing workflow uses 512 × 512 inputs and categorical mask resizing.
+The preprocessing workflow prepares 512 × 512 inputs. Images use bilinear resizing; categorical masks use nearest-neighbor resizing.
