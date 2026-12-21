@@ -35,9 +35,9 @@ No U-Net training, model accuracy, IoU score, or navigation performance is claim
 The current notebook sequence is:
 
 0. `00_ai4mars_dataset_audit.ipynb` — initial dataset structure audit.
-2. `01_ai4mars_nav_dataset_preparation.ipynb` — NAV label identification and image-mask pairing.
-3. `02_ai4mars_nav_dataset_visualization.ipynb` — sample visualization and class distribution.
-4. `03_ai4mars_nav_dataset_preprocessing.ipynb` — validation, extraction, and resizing.
-5. `04_ai4mars_nav_training_testing.ipynb` — train/test split and PyTorch input-pipeline checks.
+1. `01_ai4mars_nav_dataset_preparation.ipynb` — NAV label identification and image-mask pairing.
+2. `02_ai4mars_nav_dataset_visualization.ipynb` — sample visualization and class distribution.
+3. `03_ai4mars_nav_dataset_preprocessing.ipynb` — validation, extraction, and resizing.
+4. `04_ai4mars_nav_training_testing.ipynb` — train/test split and PyTorch input-pipeline checks.
 
 See [../notebooks/README.md](../notebooks/README.md) for run instructions.
