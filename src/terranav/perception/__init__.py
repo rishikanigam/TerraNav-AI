@@ -1,1 +1,0 @@
-"""Terrain perception components (planned)."""
