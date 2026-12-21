@@ -104,6 +104,12 @@ pip install -r requirements.txt
 
 See [docs/methodology.md](docs/methodology.md) and [docs/experiment_protocol.md](docs/experiment_protocol.md) for the current plan.
 
+## Implementation progress
+
+The initial AI4Mars data workflow has been developed in Google Colab: dataset inspection, NAV label identification, image-mask pairing and auditing, visual inspection, preprocessing to 512 × 512, and validation of the PyTorch Dataset/DataLoader batch format. See [docs/data_pipeline_progress.md](docs/data_pipeline_progress.md) for the milestone record and [data/README.md](data/README.md) for dataset setup.
+
+The next planned implementation milestone is a four-class U-Net segmentation baseline. Model training and evaluation results are not yet claimed.
+
 ## Research integrity
 
 - Clearly distinguish planned methods from implemented methods and measured results.
